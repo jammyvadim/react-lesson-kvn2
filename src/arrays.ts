@@ -1,6 +1,6 @@
-import type {CourseModel} from "./models/CourseModel.ts";
+import type {TypeCourse} from "./models/CourseModel.ts";
 
-export const coursesAndDurationArray: CourseModel[] = [
+export const coursesAndDurationArray: TypeCourse[] = [
     {title: 'JavaScript Complex', monthDuration: 5},
     {title: 'Java Complex', monthDuration: 6},
     {title: 'Python Complex', monthDuration: 6},

@@ -1,6 +1,7 @@
 import './CoursesComponent.css';
 import {coursesAndDurationArray} from "../../arrays.ts";
-import type {CourseModel} from "../../models/CourseModel.ts";
+// import type {CourseModel} from "../../models/CourseModel.ts";
+import type {TypeCourse} from "../../models/CourseModel.ts";
 import {CourseComponent} from "../course-component/CourseComponent.tsx";
 
 export const CoursesComponent = () => {
@@ -8,11 +9,10 @@ export const CoursesComponent = () => {
     return (
         <ul>
             {
-                coursesAndDurationArray.map((course: CourseModel, index: number) => {
+                coursesAndDurationArray.map((course: TypeCourse, index: number) => {
                     return <CourseComponent course={course} key={index}/>;
                 })
             }
-
         </ul>
     );
 };
