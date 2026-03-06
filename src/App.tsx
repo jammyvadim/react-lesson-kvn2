@@ -1,15 +1,14 @@
-import {CoursesComponent} from "./components/courses-component/CoursesComponent.tsx";
+import './App.css';
+import {FamilyComponent} from "./components/family-omponent/FamilyComponent.tsx";
 
-const App = () => {
+function App() {
+
+
     return (
         <>
-            <CoursesComponent/>
+            <FamilyComponent/>
         </>
     );
-};
+}
 
-export default App;
-
-// CourseModel+
-// CoursesComponent
-// CourseComponent
+export default App
